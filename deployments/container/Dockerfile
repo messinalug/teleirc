@@ -16,7 +16,7 @@ RUN adduser -D teleirc-user
 USER teleirc-user
 
 COPY --from=builder /app/teleirc /opt/teleirc/teleirc
-COPY --from=builder /app/.env /opt/teleirc/conf
+#COPY --from=builder /app/.env /opt/teleirc/conf
 
 WORKDIR /opt/teleirc
 ENTRYPOINT [ "./teleirc" ]
